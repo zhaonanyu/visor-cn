@@ -1,0 +1,4 @@
+<resources><string-array name="phrases">
+<item>高德导航</item><item>用高德导航</item><item>高德地图导航</item>
+<item>读微信</item><item>朗读微信</item><item>读一下微信</item><item>读微信消息</item><item>读一下微信消息</item><item>读最新微信</item><item>帮我读一下微信</item><item>朗读微信消息</item><item>读一下最新微信</item><item>帮我读一下最新微信</item><item>微信播报</item>
+</string-array></resources>

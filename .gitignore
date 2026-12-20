@@ -1,0 +1,29 @@
+# Android builds, local test artifacts and IDE settings
+/build/
+/out/
+/.gradle/
+/.idea/
+*.iml
+*.apk
+*.aab
+*.idsig
+*.dex
+*.class
+*.log
+local.properties
+local-build.ps1
+
+# Local credentials and release signing material
+.env
+.env.*
+signing/
+*.jks
+*.p12
+*.keystore
+*.pem
+*.key
+*.pfx
+password
+keystore.properties
+secrets.properties
+*.local

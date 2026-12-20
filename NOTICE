@@ -1,0 +1,10 @@
+Visor CN
+Copyright 2026 Visor CN contributors
+
+The following unmodified Android interface definitions are from Visor Kit
+v0.1.3 (https://github.com/macedonga/visor-kit), distributed under the
+Apache License, Version 2.0. The license text is included in LICENSE.
+
+  aidl/com/macedonga/visor/kit/ipc/IKitClient.aidl
+  aidl/com/macedonga/visor/kit/ipc/IKitService.aidl
+  aidl/com/macedonga/visor/kit/ipc/IKitSession.aidl

@@ -1,0 +1,22 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="cn.local.visorlink" android:versionCode="6" android:versionName="1.4.1">
+ <uses-sdk android:minSdkVersion="33" android:targetSdkVersion="37"/>
+ <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+ <queries>
+  <package android:name="com.macedonga.visor"/>
+  <package android:name="com.autonavi.minimap"/>
+  <package android:name="com.oplus.ttsaccessibilityengine"/>
+  <intent><action android:name="android.intent.action.TTS_SERVICE"/></intent>
+ </queries>
+ <application android:name=".Bridge" android:icon="@drawable/icon" android:label="Visor CN" android:allowBackup="false" android:theme="@android:style/Theme.Material.Light.NoActionBar">
+  <activity android:name=".Home" android:exported="true" android:windowSoftInputMode="adjustResize">
+   <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+  </activity>
+  <activity android:name=".Voice" android:exported="true" android:taskAffinity="" android:excludeFromRecents="true" android:theme="@android:style/Theme.Translucent.NoTitleBar">
+   <intent-filter><action android:name="com.macedonga.visor.kit.action.VOICE"/><category android:name="android.intent.category.DEFAULT"/></intent-filter>
+   <meta-data android:name="com.macedonga.visor.kit.VOICE_PHRASES" android:resource="@array/phrases"/>
+  </activity>
+  <service android:name=".Wx" android:label="Visor CN · 微信朗读" android:exported="false" android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE">
+   <intent-filter><action android:name="android.service.notification.NotificationListenerService"/></intent-filter>
+  </service>
+ </application>
+</manifest>
